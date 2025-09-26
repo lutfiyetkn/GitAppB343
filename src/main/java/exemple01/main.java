@@ -5,6 +5,7 @@ public class main {
         System.out.println("hello world");
         System.out.println(" bugun 26.04");
         System.out.println("v3 ");
+        System.out.println(" yeni gune merhaba " );
 
     }
 
