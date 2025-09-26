@@ -7,6 +7,9 @@ public class main {
         System.out.println("v3 ");
         System.out.println(" yeni gune merhaba " );
 
+        // version 4
+        System.out.println("gecmise yolculuk");
+
     }
 
 }
