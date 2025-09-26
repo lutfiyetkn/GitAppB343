@@ -10,6 +10,10 @@ public class main {
         // version 4
         System.out.println("gecmise yolculuk");
 
+        //version 5
+        System.out.println("hayat guzel ");
+
+
     }
 
 }
