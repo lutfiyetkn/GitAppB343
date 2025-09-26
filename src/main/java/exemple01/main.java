@@ -13,7 +13,8 @@ public class main {
         //version 5
         System.out.println("hayat guzel ");
 
-
+        //version 6
+        System.out.println("qa candir");
     }
 
 }
